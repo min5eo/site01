@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#121212">
+  <meta name="description" content="Local AI Lab — 내 손으로 직접 경험하는 로컬 AI. 실습과 프로젝트를 위한 안전한 AI 컴퓨팅 환경을 만나보세요.">
+  <title>Local AI Lab — 내 손으로 경험하는 로컬 AI</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav wrap" aria-label="주요 메뉴">
+      <a class="brand" href="#home" aria-label="Local AI Lab 홈">
+        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M5 17.5 12 5l7 12.5h-5.1L12 14l-1.9 3.5H5Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><circle cx="12" cy="12" r="1.2" fill="currentColor"/></svg></span>
+        <span>Local AI Lab</span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">회사 소개</a></li><li><a href="#system">시스템</a></li><li><a href="#guide">구축 안내</a></li><li><a href="#how">사용법</a></li><li><a href="#qa">질의응답</a></li><li><a href="#location">오시는 길</a></li>
+      </ul>
+      <a class="button nav-cta" href="#apply">계정 신청 <span class="arrow">↗</span></a>
+      <button class="menu-toggle" type="button" aria-label="메뉴 열기" aria-expanded="false" aria-controls="navLinks"><svg width="19" height="19" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M3 6h14M3 10h14M3 14h14" stroke="currentColor" stroke-width="1.5"/></svg></button>
+    </nav>
+  </header>
+
+  <main id="home">
+    <section class="hero wrap" aria-labelledby="hero-title">
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <span class="eyebrow">Private AI, made practical</span>
+          <h1 id="hero-title">AI를 배우는<br>가장 가까운 방법,<br><em>직접 써보기.</em></h1>
+          <p>고성능 장비를 직접 구매하지 않아도 괜찮습니다. Local AI Lab에서 나만의 로컬 AI 환경을 빌리고, 안전하게 실험하고, 프로젝트로 확장해 보세요.</p>
+          <div class="hero-actions"><a class="button" href="#apply">계정 신청하기 <span class="arrow">↗</span></a><a class="button button-light" href="#system">시스템 살펴보기</a></div>
+          <span class="hero-note">개인 학습부터 팀 단위 실습까지 · 사전 상담 후 이용 안내</span>
+        </div>
+        <div class="hero-visual" aria-label="로컬 AI 작업 환경을 표현한 터미널 화면">
+          <span class="visual-caption">LOCAL AI ENVIRONMENT / 01</span>
+          <div class="terminal">
+            <div class="terminal-top"><i></i><i></i><i></i><span>lab-session</span></div>
+            <div class="terminal-body">
+              <div class="term-line"><span class="term-prompt">$</span><span class="term-command">lab connect --private</span></div>
+              <div class="term-output">개인 작업 공간을 준비하고 있어요…</div>
+              <div class="term-line"><span class="term-prompt">$</span><span class="term-command">models available</span></div>
+              <div class="term-output"><span class="model-chip">LLM</span> 로컬 추론 환경<br><span class="model-chip">RAG</span> 문서 검색 실습<br><span class="model-chip">GPU</span> 예약형 컴퓨팅</div>
+              <div class="term-line"><span class="term-prompt">$</span><span class="term-command">start your project <span class="term-cursor">▍</span></span></div>
+              <div class="pulse-line"><span class="pulse-dot"></span> 독립된 작업 공간 · 가이드와 함께 시작</div>
+            </div>
+          </div>
+          <span class="visual-index">01 — 03 / PRIVATE BY DESIGN</span>
+        </div>
+      </div>
+    </section>
+
+    <div class="intro-strip">
+      <div class="intro-inner wrap"><span class="intro-label">BUILT FOR CURIOUS MINDS</span><div class="intro-values"><span>직접 경험하는 로컬 AI</span><span>안전한 독립 환경</span><span>실습부터 프로젝트까지</span></div></div>
+    </div>
+
+    <section class="section wrap" id="about">
+      <div class="about-grid">
+        <div><span class="eyebrow">About the lab</span><div class="about-lead">AI를 멀리서 바라보는 대신,<br><em>내 환경에서 직접 다루는 경험</em>을 만듭니다.</div></div>
+        <div class="about-detail"><p>Local AI Lab은 로컬 AI를 배우고 실험하려는 사람들을 위한 컴퓨팅 환경 대여 서비스입니다. 복잡한 초기 구축 부담은 낮추고, 사용자는 학습·검증·개발에 집중할 수 있도록 돕습니다.</p><p>일반 IT 관계자에게는 새로운 기술을 검토할 안전한 실험 공간을, 학생에게는 실제 프로젝트를 시작할 수 있는 첫 환경을 제공합니다.</p>
+          <div class="about-principles"><div class="principle"><strong>배우기 쉽게</strong><span>단계별 가이드와 시작 안내를 제공합니다.</span></div><div class="principle"><strong>분리해서 안전하게</strong><span>계정별 작업 공간으로 실험을 지원합니다.</span></div><div class="principle"><strong>목적에 맞게</strong><span>학습과 검증 목적에 맞춰 이용을 상담합니다.</span></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section system-section" id="system">
+      <div class="wrap">
+        <div class="section-head"><div><span class="eyebrow">The system</span><h2>내 컴퓨터에 설치하지 않고<br>나만의 AI 실습 환경으로.</h2></div><p>브라우저에서 접속해 필요한 도구를 사용합니다. 제공 자원과 운영 방식은 신청 목적과 이용 가능 일정에 따라 안내합니다.</p></div>
+        <div class="system-layout">
+          <div class="system-aside"><span class="eyebrow">How it works</span><h3>필요한 만큼 연결하고<br>직접 실험합니다.</h3><p>로컬 모델 구동, 프롬프트 실험, 문서 기반 검색 등 실제 업무와 학습에 가까운 시나리오를 다뤄볼 수 있습니다.</p><span class="aside-label">ACCESS → WORKSPACE → BUILD</span></div>
+          <div class="system-flow" aria-label="이용 흐름">
+            <div class="flow-node"><span class="flow-number">01 / ACCESS</span><strong>접속</strong><small>승인된 계정으로<br>작업 환경에 접속</small></div><div class="flow-arrow" aria-hidden="true">→</div>
+            <div class="flow-node active"><span class="flow-number">02 / EXPLORE</span><strong>실습</strong><small>모델과 도구를<br>직접 사용하고 비교</small></div><div class="flow-arrow" aria-hidden="true">→</div>
+            <div class="flow-node"><span class="flow-number">03 / CREATE</span><strong>확장</strong><small>학습 결과를<br>프로젝트로 발전</small></div>
+            <div class="system-foot"><span>환경 예시: 로컬 LLM · RAG · 개발 도구</span><span>※ 실제 제공 범위는 상담을 통해 확인해 주세요.</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section wrap" id="guide">
+      <div class="section-head"><div><span class="eyebrow">Setup guide</span><h2>처음부터 혼자 구축하지 않아도<br>괜찮습니다.</h2></div><p>장비 선정과 운영 환경이 낯설다면, 먼저 무엇을 만들고 싶은지 알려주세요. 목적에 맞는 시작 방법을 함께 정리합니다.</p></div>
+      <div class="build-grid">
+        <article class="build-item"><span class="build-num">01</span><div><h3>목표와 사용 사례 정리</h3><p>학습, PoC, 사내 검토 등 사용 목적과 다루려는 데이터 유형을 정리합니다.</p></div></article>
+        <article class="build-item"><span class="build-num">02</span><div><h3>환경·이용 범위 상담</h3><p>필요한 도구, 접속 방식, 이용 기간과 자원 범위를 함께 확인합니다.</p></div></article>
+        <article class="build-item"><span class="build-num">03</span><div><h3>계정 및 시작 가이드 제공</h3><p>이용 승인 후 접속 정보를 안전하게 전달하고 첫 실행을 안내합니다.</p></div></article>
+        <article class="build-item"><span class="build-num">04</span><div><h3>실험 결과와 다음 단계</h3><p>작업을 정리하고 결과에 따라 확장·종료 방법을 안내합니다.</p></div></article>
+      </div>
+      <div class="build-note"><p><strong>이미 직접 구축하려는 팀이라면</strong>온프레미스 GPU 서버, 네트워크 분리, 계정 운영 등 구축 검토 상담도 신청할 수 있습니다. 세부 범위는 별도 협의가 필요합니다.</p><a class="button build-cta" href="#apply">구축 상담 <span class="arrow" aria-hidden="true">↗</span></a></div>
+    </section>
+
+    <section class="section usage-section wrap" id="how">
+      <div class="section-head"><div><span class="eyebrow">Getting started</span><h2>신청부터 첫 실험까지,<br>네 단계로 시작하세요.</h2></div><p>절차와 승인 일정은 신청 내용 및 운영 상황에 따라 달라질 수 있습니다.</p></div>
+      <div class="usage-list">
+        <div class="usage-row"><span class="step">STEP 01</span><h3>이용 신청</h3><p>대상, 사용 목적, 희망 기간을 작성합니다.</p><span class="step-arrow">↘</span></div>
+        <div class="usage-row"><span class="step">STEP 02</span><h3>상담 및 확인</h3><p>필요 자원과 이용 조건을 확인하고 안내를 받습니다.</p><span class="step-arrow">↘</span></div>
+        <div class="usage-row"><span class="step">STEP 03</span><h3>접속 및 실습</h3><p>계정과 시작 가이드에 따라 작업 공간에 접속합니다.</p><span class="step-arrow">↘</span></div>
+        <div class="usage-row"><span class="step">STEP 04</span><h3>정리 및 종료</h3><p>필요한 결과물을 저장하고 안내된 절차에 따라 이용을 마칩니다.</p><span class="step-arrow">✓</span></div>
+      </div>
+    </section>
+
+    <section class="section apply-section" id="apply">
+      <div class="apply-grid wrap">
+        <div class="apply-copy"><span class="eyebrow">Request access</span><h2>내 아이디어를<br>실험으로 바꿔보세요.</h2><p>간단한 신청 내용을 남기면 이용 목적에 맞는 환경과 절차를 안내해 드립니다. 실제 신청 접수 기능은 서비스 운영 환경과 연결해야 합니다.</p><div class="apply-meta">신청 전 준비하면 좋아요<br>· 이용 대상 및 소속<br>· 해보고 싶은 작업 또는 프로젝트<br>· 희망 이용 기간</div></div>
+        <form class="apply-form" id="applyForm">
+          <div class="form-row"><div class="field"><label for="applicant">이름</label><input id="applicant" name="applicant" autocomplete="name" placeholder="이름을 입력해 주세요" required></div><div class="field"><label for="role">이용 대상</label><select id="role" name="role" required><option value="">선택해 주세요</option><option>일반 IT 관계자</option><option>학생</option><option>교육·연구기관</option><option>기타</option></select></div></div>
+          <div class="field"><label for="email">이메일</label><input id="email" name="email" type="email" autocomplete="email" placeholder="답변받을 이메일 주소" required></div>
+          <div class="field"><label for="purpose">사용 목적</label><textarea id="purpose" name="purpose" placeholder="어떤 실험이나 프로젝트를 계획하고 있나요?" required></textarea></div>
+          <label class="consent"><input type="checkbox" required><span>신청 안내를 위한 정보 제공에 동의합니다. 이 데모 페이지는 입력 정보를 서버로 전송하거나 저장하지 않습니다.</span></label>
+          <button class="button form-submit" type="submit">신청 내용 확인하기 <span class="arrow">↗</span></button>
+          <div class="form-message" id="formMessage" role="status" aria-live="polite">입력 내용을 확인했습니다. 현재 데모 화면에서는 접수가 전송되지 않습니다. 실제 운영 시 신청 처리 시스템을 연결해 주세요.</div>
+        </form>
+      </div>
+    </section>
+
+    <section class="section wrap" id="qa">
+      <div class="board-layout">
+        <div class="board-copy"><span class="eyebrow">Board &amp; Q&amp;A</span><h2 class="board-title">자주 묻는<br>질문과 답변</h2><p>이용 전 자주 궁금해하는 내용을 정리했습니다. 추가 문의는 계정 신청에 질문을 함께 남겨주세요.</p><a class="button button-light" href="#apply">질문과 함께 신청하기</a></div>
+        <div><div class="board-list">
+          <article class="qa-item open"><button class="qa-trigger" type="button" aria-expanded="true"><span>로컬 AI가 무엇인가요?</span><span aria-hidden="true">+</span></button><div class="qa-answer"><div><p>외부 AI 서비스에 데이터를 보내는 대신, 사용자가 관리하는 컴퓨터나 서버에서 모델을 실행하는 방식을 말합니다. 구체적인 보안 수준은 구성과 운영 정책에 따라 달라집니다.</p></div></div></article>
+          <article class="qa-item"><button class="qa-trigger" type="button" aria-expanded="false"><span>AI 개발 경험이 없어도 이용할 수 있나요?</span><span aria-hidden="true">+</span></button><div class="qa-answer"><div><p>네. 이용 목적을 먼저 상담하고 제공되는 시작 안내를 따라 기본적인 사용 흐름을 경험할 수 있습니다. 모델 학습이나 개발은 별도의 기술 지식이 필요할 수 있습니다.</p></div></div></article>
+          <article class="qa-item"><button class="qa-trigger" type="button" aria-expanded="false"><span>입력한 데이터는 어떻게 처리되나요?</span><span aria-hidden="true">+</span></button><div class="qa-answer"><div><p>데이터 보관 및 삭제 방식은 실제 서비스 운영 정책과 환경 설정에 따라 달라집니다. 민감하거나 기밀인 자료는 정책을 확인하기 전까지 입력하지 말아 주세요.</p></div></div></article>
+          <article class="qa-item"><button class="qa-trigger" type="button" aria-expanded="false"><span>이용 요금과 사용 가능한 장비를 알 수 있나요?</span><span aria-hidden="true">+</span></button><div class="qa-answer"><div><p>이 페이지는 안내용 시안으로 요금과 장비 사양을 확정해 표시하지 않았습니다. 신청 시 사용 목적과 희망 기간을 바탕으로 실제 제공 조건을 안내하도록 운영 정보를 연결해야 합니다.</p></div></div></article>
+        </div><div class="board-bottom"><span>FAQ · 서비스 안내</span><span>답변 내용은 운영 정책 확정 후 업데이트됩니다.</span></div></div>
+      </div>
+    </section>
+
+    <section class="location-section wrap" id="location">
+      <div class="location-panel">
+        <div class="location-map" role="img" aria-label="온라인 상담 중심으로 운영되는 Local AI Lab 안내 그래픽"><span class="map-label">LOCAL AI LAB / ACCESS</span><div class="map-pin" aria-hidden="true"><span>⌂</span></div><span class="map-caption">온라인 상담 · 방문은 사전 협의</span></div>
+        <div class="location-copy"><span class="eyebrow">Location &amp; contact</span><h2>어디서든 시작할 수 있게.</h2><p>Local AI Lab은 온라인 상담을 중심으로 안내합니다. 대면 미팅이나 방문이 필요한 경우 계정 신청을 통해 먼저 일정을 문의해 주세요.</p><a href="#apply">상담 및 방문 문의 <span class="arrow location-arrow">↗</span></a></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <div class="footer-main"><div class="footer-brand"><a class="brand" href="#home"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M5 17.5 12 5l7 12.5h-5.1L12 14l-1.9 3.5H5Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><circle cx="12" cy="12" r="1.2" fill="currentColor"/></svg></span><span>Local AI Lab</span></a><p>내 손으로 직접 경험하는 로컬 AI.<br>학습과 실험을 위한 프라이빗 컴퓨팅 환경.</p></div><div class="footer-links"><a href="#about">회사 소개</a><a href="#system">시스템 소개</a><a href="#guide">구축 안내</a><a href="#how">사용법</a><a href="#apply">계정 신청</a><a href="#qa">질의응답</a><a href="#location">오시는 길</a></div></div>
+      <div class="footer-bottom"><span>© <span id="year"></span> Local AI Lab. All rights reserved.</span><span>운영자 연락처 및 사업자 정보는 실제 운영 정보로 연결해 주세요.</span></div>
+    </div>
+  </footer>
+  <script>
+    const menuButton = document.querySelector('.menu-toggle');
+    const navLinks = document.querySelector('#navLinks');
+    menuButton.addEventListener('click', () => {
+      const isOpen = navLinks.classList.toggle('open');
+      menuButton.setAttribute('aria-expanded', String(isOpen));
+      menuButton.setAttribute('aria-label', isOpen ? '메뉴 닫기' : '메뉴 열기');
+    });
+    navLinks.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
+      navLinks.classList.remove('open');
+      menuButton.setAttribute('aria-expanded', 'false');
+      menuButton.setAttribute('aria-label', '메뉴 열기');
+    }));
+    document.querySelectorAll('.qa-trigger').forEach(button => button.addEventListener('click', () => {
+      const item = button.closest('.qa-item');
+      const isOpen = item.classList.toggle('open');
+      button.setAttribute('aria-expanded', String(isOpen));
+    }));
+    document.querySelector('#applyForm').addEventListener('submit', event => {
+      event.preventDefault();
+      if (!event.currentTarget.reportValidity()) return;
+      document.querySelector('#formMessage').classList.add('show');
+    });
+    document.querySelector('#year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
